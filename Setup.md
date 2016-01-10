@@ -25,3 +25,11 @@ Folgende Schritte sind notwendig:
 4. Als Root-Directory den zuvor gewählen Ziel-Pfad nutzen
 5. Es sollte ein Projekt gefunden werden, anschließend Finish wählen
 
+## Starten
+1. Startkonfiguration erstellen mit Run -> Run Configurations...
+2. Rechte Maustaste auf Maven build -> New
+3. Name: start backend
+4. Base Directory: Browse Workspace... -> backend auswählen und bestätigen
+5. Goals: spring-boot:run
+6. Apply und dann Run wählen
+7. Nach dem Start kann zukünftig immer mit der Konfiguration das Backend gestartet werden 
