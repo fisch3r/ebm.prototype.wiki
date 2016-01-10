@@ -22,7 +22,7 @@ Folgende Schritte sind notwendig:
 1. Eclipse entpacken und starten. Als Workspace ein Verzeichnis wählen, nicht das Verzeichnis das zuvor als Ziel Pfad genutzt wurde!
 2. Rechte Maustaste im Project Explorer -> Import -> Import...
 3. Unter Maven -> Existing Maven Projects auswählen und mit Next bestätigen
-4. Als Root-Directory den zuvor gewählen Ziel-Pfad nutzen
+4. Als Root-Directory den zuvor gewählten Ziel-Pfad nutzen
 5. Es sollte ein Projekt gefunden werden, anschließend Finish wählen
 
 ## Starten
