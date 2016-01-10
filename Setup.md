@@ -3,6 +3,7 @@
 ## Git
 Zunächst wird die Git Runtime benötigt. SourceTree hilft beim Arbeiten mit Git. Wichtiger Bestandteil der Git Runtime ist die Git Bash. Damit können verschiedene Kommandos, die man sonst nur in Linux Umgebungen zur Verfügung hat, ausgeführt werden. 
 Folgende Schritte sind notwendig: 
+
 1. Ausführen von Git-2.7.0-64-bit.exe
 2. Ausführen von SourceTreeSetup_1.7.0.32509.exe
 
