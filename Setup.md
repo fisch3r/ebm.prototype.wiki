@@ -16,3 +16,11 @@ Folgende Schritte sind notwendig:
 1. Source Tree starten und Neues Repository -> Von URL klonen
 2. Quell-URL: URL von https://github.com/fisch3r/ebm.prototype kopieren
 3. Ziel-Pfad wählen und anschließen "Klone"
+
+## Eclipse
+1. Eclipse entpacken und starten. Als Workspace ein Verzeichnis wählen, nicht das Verzeichnis das zuvor als Ziel Pfad genutzt wurde!
+2. Rechte Maustaste im Project Explorer -> Import -> Import...
+3. Unter Maven -> Existing Maven Projects auswählen und mit Next bestätigen
+4. Als Root-Directory den zuvor gewählen Ziel-Pfad nutzen
+5. Es sollte ein Projekt gefunden werden, anschließend Finish wählen
+
